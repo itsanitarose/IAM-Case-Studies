@@ -15,13 +15,13 @@ Each ticket starts with a business request. I document my investigation, recomme
 
 ## 🎫 Tickets
 
-This series was developed by analysing common requirements across entry-level and junior IAM job descriptions.<br>
+This series was developed by analysing common job requirements across entry-level and junior IAM job descriptions.<br>
 Each ticket is its own repository. This page tracks the series.
 
 <br>
 
 
-| Week | Ticket | Started | Status | Requirements Matrix |
+| Week | Ticket | Started | Status | Job Requirements Matrix |
 |---|---|---|---|---|
 | 01 | [User Access Review](https://github.com/itsanitarose/Access-Review) | 5 Oct | Closed | [View matrix](https://github.com/itsanitarose/Access-Review/blob/main/IAM%20Job%20Requirements%20Map.md) |
 | 02 | [Permission Sprawl & RBAC](https://github.com/itsanitarose/Permission-Sprawl-RBAC) | 12 Oct | Closed | [View matrix](https://github.com/itsanitarose/Permission-Sprawl-RBAC/blob/main/IAM%20Job%20Requirements%20Map.md) |
