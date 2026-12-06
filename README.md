@@ -31,6 +31,7 @@ Each ticket is its own repository. This page tracks the series.
 | 06 | [RBAC Role Redesign](https://github.com/itsanitarose/RBAC-Role-Redesign) | 9 Nov | Closed | [View matrix](https://github.com/itsanitarose/RBAC-Role-Redesign/blob/main/IAM%20Job%20Requirements%20Map.md) |
 | 07 | [Sign-in Triage & Policy Design](https://github.com/itsanitarose/Sign-in-Triage-Policy-Design) | 16 Nov | Closed | [View matrix](https://github.com/itsanitarose/Sign-in-Triage-Policy-Design/blob/main/IAM%20Job%20Requirements%20Map.md) |
 | 08 | [Third-Party App Review](https://github.com/itsanitarose/Third-Party-App-Review) | 23 Nov | Closed | [View matrix](https://github.com/itsanitarose/Third-Party-App-Review/blob/main/IAM%20Job%20Requirements%20Map.md) |
+| 09 | [Global Admin Cleanup](https://github.com/itsanitarose/Global-Admin-Cleanup) | 30 Nov | In progress | [View matrix](https://github.com/itsanitarose/Global-Admin-Cleanup/blob/main/IAM%20Job%20Requirements%20Map.md) |
 
 *New tickets are added weekly.*
 
